@@ -27,6 +27,17 @@
     </image>
     <itunes:image href="https://d26qmx46pp-gif.github.io/MAREA_SHTG_DAILY/cover.jpg"/>
     <!-- Add new <item> blocks below this line, newest first -->
+<item>
+  <title>SHTG Digest — Tuesday December 1, 2026</title>
+  <description><![CDATA[A quiet, meta-analysis-heavy cycle — no top-tier journal hits, but two new pooled RCT analyses reinforce that APOC3 silencing is the strongest TG- and pancreatitis-lowering lever in SHTG, while the industry story remains Tryngolza's slow sHTG launch and Arrowhead's pending plozasiran sHTG filing.]]></description>
+  <pubDate>Tue, 01 Dec 2026 06:00:00 -0800</pubDate>
+  <guid isPermaLink="false">shtg-digest-2026-12-01</guid>
+  <enclosure url="https://d26qmx46pp-gif.github.io/MAREA_SHTG_DAILY/episodes/shtg-podcast-2026-12-01.mp3" length="7641600" type="audio/mpeg"/>
+  <itunes:title>SHTG Digest — Tuesday December 1, 2026</itunes:title>
+  <itunes:duration>7:00</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+  <itunes:explicit>false</itunes:explicit>
+</item>
     <item>
       <title>SHTG Digest — Sunday November 22, 2026</title>
       <description><![CDATA[A thin, second-tier week. A large Rader-lab Mendelian randomization study ties genetic ANGPTL3/ANGPTL4 inhibition and LPL enhancement to lower CKD risk, and a modeling paper claims plozasiran beats olezarsen on reaching TG <500 mg/dL in FCS. On the industry side, the only in-window story is the FDA approval of Regeneron's Alnylam-discovered siRNA Livsayis (cemdisiran), which is platform news, not lipid news.]]></description>
