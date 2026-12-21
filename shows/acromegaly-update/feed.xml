@@ -28,6 +28,20 @@
     <itunes:image href="https://d26qmx46pp-gif.github.io/MAREA_SHTG_DAILY/shows/acromegaly-update/cover.jpg"/>
     <!-- Add new <item> blocks below this line, newest first -->
     <item>
+      <title>Acromegaly Update — Monday December 21, 2026</title>
+      <description><![CDATA[A quiet acromegaly week centered on the human cost of the disease — quality of life, sexual function, cognition and prostate changes — while rare disease industry news was dominated by AstraZeneca's $10.1 billion deal for Rhythm Pharmaceuticals.]]></description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 -0000</pubDate>
+      <guid isPermaLink="false">acromegaly-update-2026-12-21</guid>
+      <enclosure
+        url="https://d26qmx46pp-gif.github.io/MAREA_SHTG_DAILY/shows/acromegaly-update/episodes/2026-12-21.mp3"
+        length="6164414"
+        type="audio/mpeg"/>
+      <itunes:title>Acromegaly Update — Monday December 21, 2026</itunes:title>
+      <itunes:duration>7:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Acromegaly Update — Monday December 14, 2026</title>
       <description><![CDATA[A thin acromegaly week, led by a Brazilian real-world study that found switching patients from octreotide to lanreotide lowered IGF-1 and cut drug costs, plus phase 2 data for oral paltusotine in carcinoid syndrome. On the industry side, Denali's Sanfilippo enzyme therapy met its biomarker goal, the FDA asked Cogent for liver safeguards late in review, Epicrispr is going public through a SPAC to fund its FSHD program, and Sanofi put rare diseases at the center of a narrower R&D strategy.]]></description>
       <pubDate>Mon, 14 Dec 2026 06:00:00 -0000</pubDate>
